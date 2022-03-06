@@ -21,8 +21,8 @@ A major rewrite started in April 2014, introducing a couple of breaking changes:
 1. Removed the `InputGeometry` class. The new `IPolygon` interface allows direct access to points, segments, holes and regions, thus methods like `AddPoint` or `AddSegment` from the `InputGeometry` class are no longer needed. The `Contour` class allows adding contours and (possibly non-convex) holes in an easy way.
 2. Removed public `Mesh` constructor. A mesh can be created by the `GenericMesher` class in the `TriangleNet.Meshing` namespace. The preferred method is to use one of the extension methods of the `IPolygon` interface. If you simply want to triangulate a pointset, you now have access to the Delaunay algorithms in the `TriangleNet.Meshing.Algorithm` namespace.
 3. Removed public access to `Behavior` class. Mesh creation can be controlled by the new `ConstraintOptions` and `QualityOptions` classes. The `Verbose` option was moved to the `Log` class.
-4. Removed Load method from Mesh class. Use the `Converter.Instance` singleton in the `TriangleNet.Meshing` namespace or the `TriangleFormat` class in the `TriangleNet.IO` namespace to load meshes.
-5. Removed Smooth method from Mesh class. Use the `SimpleSmoother` class in the `TriangleNet.Smoothing` namespace.
+4. Removed *Load* method from `Mesh` class. Use the `Converter.Instance` singleton in the `TriangleNet.Meshing` namespace or the `TriangleFormat` class in the `TriangleNet.IO` namespace to load meshes.
+5. Removed *Smooth* method from `Mesh` class. Use the `SimpleSmoother` class in the `TriangleNet.Smoothing` namespace.
 
 ## Beta 4.x
 
