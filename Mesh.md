@@ -18,6 +18,7 @@ The triangulation algorithms in the `TriangleNet.Meshing.Algorithm` namespace in
 * Dwyer (Divide & Conquer) (*the default algorithm*)
 * Sweepline (*reasonably fast*)
 * Incremental (*slow*)
+
 All classes implement the `ITriangulator` interface, so they can be used to create a mesh from a given point set.
 
 ## Triangulating a polygon
