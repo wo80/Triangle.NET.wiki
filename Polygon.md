@@ -1,4 +1,4 @@
-# Creating a Polygon (Beta 4)
+# Creating a polygon
 
 The `IPolygon` interface provides a minimal interface to construct geometries consisting of points and segments, which may form a polygon (probably with holes), known as a *planar straight-line graph* ([PSLG](https://en.wikipedia.org/wiki/Planar_straight-line_graph)). The following examples will show different ways to create a simple box with a hole.
 
