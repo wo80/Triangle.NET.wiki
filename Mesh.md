@@ -9,7 +9,7 @@ All three interfaces are implemented by the `GenericMesher` class (located in th
 
 The following example shows (from left to right) an input polygon, the triangulated point set, the mesh with segments inserted, and the mesh with quality settings applied:
 
-![mesh example](imgages/mesh.png)
+![mesh example](images/mesh.png)
 
 ## Triangulation algorithms
 
