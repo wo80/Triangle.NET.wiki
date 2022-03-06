@@ -63,7 +63,7 @@ public static void Example()
     p.Add(new Segment(v[2], v[3], 1), 0);
     p.Add(new Segment(v[3], v[0], 1), 0);
         
-    v = new Vertex[4](4)
+    v = new Vertex[4]
     {
         new Vertex(1.0, 1.0, 2),
         new Vertex(2.0, 1.0, 2),
