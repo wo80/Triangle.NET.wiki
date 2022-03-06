@@ -5,6 +5,7 @@ Mesh creation in Triangle.NET is controlled by three interfaces:
 * `ITriangulator` for triangulating point sets
 * `IConstraintMesher` for triangulating polygons
 * `IQualityMesher` for creating quality meshes of polygons
+
 All three interfaces are implemented by the `GenericMesher` class (located in the `TriangleNet.Meshing` namespace).
 
 The following example shows (from left to right) an input polygon, the triangulated point set, the mesh with segments inserted, and the mesh with quality settings applied:
