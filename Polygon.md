@@ -15,7 +15,7 @@ public static void Example()
     var p = new Polygon();
 
     // Add the outer box contour with boundary marker 1.
-    p.Add(new Contour(new Vertex[4](4)
+    p.Add(new Contour(new Vertex[4]
     {
         new Vertex(0.0, 0.0, 1),
         new Vertex(3.0, 0.0, 1),
@@ -24,7 +24,7 @@ public static void Example()
     }, 1));
         
     // Add the inner box contour with boundary marker 2.
-    p.Add(new Contour(new Vertex[4](4)
+    p.Add(new Contour(new Vertex[4]
     {
         new Vertex(1.0, 1.0, 2),
         new Vertex(2.0, 1.0, 2),
@@ -49,7 +49,7 @@ public static void Example()
 {
     var p = new Polygon();
 
-    var v = new Vertex[4](4)
+    var v = new Vertex[4]
     {
         new Vertex(0.0, 0.0, 1),
         new Vertex(3.0, 0.0, 1),
@@ -58,10 +58,10 @@ public static void Example()
     };
 
     // Add segments of the outer box.
-    p.Add(new Segment(v[0](0), v[1](1), 1), 0);
-    p.Add(new Segment(v[1](1), v[2](2), 1), 0);
-    p.Add(new Segment(v[2](2), v[3](3), 1), 0);
-    p.Add(new Segment(v[3](3), v[0](0), 1), 0);
+    p.Add(new Segment(v[0], v[1], 1), 0);
+    p.Add(new Segment(v[1], v[2], 1), 0);
+    p.Add(new Segment(v[2], v[3], 1), 0);
+    p.Add(new Segment(v[3], v[0], 1), 0);
         
     v = new Vertex[4](4)
     {
@@ -72,10 +72,10 @@ public static void Example()
     };
 
     // Add segments of the inner box.
-    p.Add(new Segment(v[0](0), v[1](1), 2), 0);
-    p.Add(new Segment(v[1](1), v[2](2), 2), 0);
-    p.Add(new Segment(v[2](2), v[3](3), 2), 0);
-    p.Add(new Segment(v[3](3), v[0](0), 2), 0);
+    p.Add(new Segment(v[0], v[1], 2), 0);
+    p.Add(new Segment(v[1], v[2], 2), 0);
+    p.Add(new Segment(v[2], v[3], 2), 0);
+    p.Add(new Segment(v[3], v[0], 2), 0);
 
     // Add the hole.
     p.Holes.Add(new Point(1.5, 1.5));
