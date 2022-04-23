@@ -1,6 +1,6 @@
 # Triangle.NET
 
-A short history of Triangle.NET.
+A brief history of Triangle.NET.
 
 ## Beta 1 (2012-03-21)
 
