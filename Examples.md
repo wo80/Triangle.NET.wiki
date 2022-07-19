@@ -16,3 +16,4 @@
 ### Other
 
 * Processing regions of a complex geometry using the `RegionIterator` class - [view gist](https://gist.github.com/wo80/fe9b40925cdfdafedad935457c4768dd)
+* Computing additional nodes of quadratic elements - [view gist](https://gist.github.com/wo80/d531b52108327f710a80d301ea37fdc1)
