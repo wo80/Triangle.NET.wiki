@@ -1,5 +1,3 @@
-# Triangle.NET
-
 A brief history of Triangle.NET.
 
 ## Beta 1 (2012-03-21)
@@ -23,6 +21,7 @@ A major rewrite started in April 2014, introducing a couple of breaking changes:
 3. Removed public access to `Behavior` class. Mesh creation can be controlled by the new `ConstraintOptions` and `QualityOptions` classes. The `Verbose` option was moved to the `Log` class.
 4. Removed *Load* method from `Mesh` class. Use the `Converter.Instance` singleton in the `TriangleNet.Meshing` namespace or the `TriangleFormat` class in the `TriangleNet.IO` namespace to load meshes.
 5. Removed *Smooth* method from `Mesh` class. Use the `SimpleSmoother` class in the `TriangleNet.Smoothing` namespace.
+6. Included Shewchuk's [robust geometric predicates](https://www.cs.cmu.edu/~quake/robust.html).
 
 ## Beta 4.x
 
