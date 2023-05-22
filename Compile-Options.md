@@ -4,7 +4,7 @@ The following features can be enabled by either adding the relevant constants to
 ```
 or by passing them on the command line
 ```cmd
-dotnet build "/p:DefineConstants=USE_Z%3BSMOOTHER_DENSITY"
+dotnet build /p:DefineConstants="USE_Z%3BSMOOTHER_DENSITY"
 ```
 
 ## Options
